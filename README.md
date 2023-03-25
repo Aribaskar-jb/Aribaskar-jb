@@ -19,6 +19,17 @@ Here are some ideas to get you started:
 
 ![Aribaskar-jb GitHub stats](https://github-readme-stats.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true)
 
+``` JavaScript
+while(Coffee){
+   Code;
+   if(!Coffee){
+      Coffee.refill();
+      continue;
+   }
+}
+return Excellence
+```
+
 [![An image of @aribaskarjb's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/aribaskarjb)](https://holopin.io/@aribaskarjb)
 
 <div id="badges" align = "center">
