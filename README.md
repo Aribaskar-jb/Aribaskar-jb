@@ -1,4 +1,6 @@
 ### Hi there  I'm Aribaskar👋
+
+I am a Front End Developer With over two years of experience with technology, I have used a variety of frontend technologies such as React, JavaScript, and TypeScript on medical and management system domains. During this time, I have gained a vast amount of knowledge in regards to UI/UX design principles, web development best practices and various other technologies used for web development. My experience has allowed me to learn how to build performance user interfaces using the aforementioned technologies as well as how to quickly prototype user interfaces. Additionally, I am able to use my skills in problem solving and debugging code to help create quality software solutions for clients
 <!--
 **Aribaskar-jb/Aribaskar-jb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
