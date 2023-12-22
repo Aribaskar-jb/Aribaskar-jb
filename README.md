@@ -40,7 +40,6 @@ return Excellence
 ### 👨‍💻Find me here! :
 
 * LinkedIn - https://www.linkedin.com/in/aribaskar-jb/
-* GitHub - https://www.linkedin.com/in/aribaskar-jb/
 * Instagram - https://www.instagram.com/aribaskar_jb/
 * Portfolio - https://aribaskar.tech/
 * LeetCode - https://leetcode.com/Aribaskar_jb/
