@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me j.b.aribaskar1515@gmail.com
 
 <div style="display: flex;" align = "center">
-   <img src="https://github-readme-stats.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true" alt="GitHub Stats" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+   <img src="https://github-readme-stats.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true" alt="GitHub Stats" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://leetcode-badge-showcase.vercel.app/api?username=Aribaskar_jb&theme=github-dark" alt="LeetCode Badges" width="230" />
 
 </div>
