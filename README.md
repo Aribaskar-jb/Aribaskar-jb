@@ -38,18 +38,19 @@ return Excellence
 ```
 
 ### 👨‍💻Find me here! :
+
+* LinkedIn - https://www.linkedin.com/in/aribaskar-jb/
+* GitHub - https://www.linkedin.com/in/aribaskar-jb/
+* Instagram - https://www.instagram.com/aribaskar_jb/
+* Portfolio - https://aribaskar.tech/
+* LeetCode - https://leetcode.com/Aribaskar_jb/
+
 <div id="badges" align = "center">
   <a href="https://www.linkedin.com/in/aribaskar-j-b-2a9735229/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
   <a href="https://medium.com/@Aribaskar-jb">
     <img src="https://img.shields.io/badge/Medium-grey?style=for-the-badge&logo=medium&logoColor=white" alt="medium Badge"/>
-  </a>
-  <a href="https://medium.com/@Aribaskar-jb">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
-  <a href="https://medium.com/@Aribaskar-jb">
-    <img src="https://img.shields.io/badge/hashnode-orange?style=for-the-badge&logo=hashnode&logoColor=royalblue" alt="hashnode Badge"/>
   </a>
 </div>
 <img src="https://github.com/ArshErgon/ArshErgon/blob/main/assets/header/lineBar.png" width="100%" height="8px"/>
