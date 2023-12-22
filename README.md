@@ -17,7 +17,12 @@ Here are some ideas to get you started:
 - 💬 Ask me about web development
 - 📫 How to reach me j.b.aribaskar1515@gmail.com
 
-![Aribaskar-jb GitHub stats](https://github-readme-stats.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true)
+<div style="display: flex;" align = "center">
+   <img src="https://github-readme-stats.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true" alt="GitHub Stats" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=Aribaskar_jb&theme=github-dark" alt="LeetCode Badges" width="230" />
+
+</div>
+
 
 ``` JavaScript
 while(Coffee){
@@ -30,6 +35,7 @@ while(Coffee){
 return Excellence
 ```
 
+
 [![An image of @aribaskarjb's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/aribaskarjb)](https://holopin.io/@aribaskarjb)
 
 ### 👨‍💻Find me here! :
@@ -37,13 +43,13 @@ return Excellence
   <a href="https://www.linkedin.com/in/aribaskar-j-b-2a9735229/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-<!--   <a href="">
+  <a href="https://medium.com/@Aribaskar-jb">
     <img src="https://img.shields.io/badge/Medium-grey?style=for-the-badge&logo=medium&logoColor=white" alt="medium Badge"/>
-  </a> -->
-  <a href="">
+  </a>
+  <a href="https://medium.com/@Aribaskar-jb">
     <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
   </a>
-  <a href="">
+  <a href="https://medium.com/@Aribaskar-jb">
     <img src="https://img.shields.io/badge/hashnode-orange?style=for-the-badge&logo=hashnode&logoColor=royalblue" alt="hashnode Badge"/>
   </a>
 </div>
