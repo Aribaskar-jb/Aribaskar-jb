@@ -14,8 +14,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 - 🌱 I’m currently learning Front end development
-- 💬 Ask me about web development
 - 📫 How to reach me j.b.aribaskar1515@gmail.com
+- 💬 Ask me about web development
+- 📫 More details - aribaskar.tech
 
 <div style="display: flex;" align = "center">
    <img src="https://github-readme-stats.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true" alt="GitHub Stats" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
