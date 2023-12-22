@@ -24,6 +24,8 @@ Here are some ideas to get you started:
 </div>
 
 
+[![An image of @aribaskarjb's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/aribaskarjb)](https://holopin.io/@aribaskarjb)
+
 ``` JavaScript
 while(Coffee){
    Code;
@@ -34,9 +36,6 @@ while(Coffee){
 }
 return Excellence
 ```
-
-
-[![An image of @aribaskarjb's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/aribaskarjb)](https://holopin.io/@aribaskarjb)
 
 ### 👨‍💻Find me here! :
 <div id="badges" align = "center">
