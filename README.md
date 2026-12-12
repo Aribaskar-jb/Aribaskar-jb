@@ -1,59 +1,53 @@
-### Hi there  I'm Aribaskar👋
+### Hi there, I'm Aribaskar 👋
 
-I am a Front End Developer With over two years of experience with technology, I have used a variety of frontend technologies such as React, JavaScript, and TypeScript on medical and management system domains. During this time, I have gained a vast amount of knowledge in regards to UI/UX design principles, web development best practices and various other technologies used for web development. My experience has allowed me to learn how to build performance user interfaces using the aforementioned technologies as well as how to quickly prototype user interfaces. Additionally, I am able to use my skills in problem solving and debugging code to help create quality software solutions for clients
-<!--
-**Aribaskar-jb/Aribaskar-jb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Software Development Engineer** at **Horizon56** with nearly **3 years of experience** building scalable web applications, AI-powered developer workflows, and rich-text editing systems. While my core strength lies in frontend architecture (**Vue.js, Angular, React, TypeScript, ProseMirror/Tiptap**), I work across the full stack with **Python, FastAPI, .NET, and GraphQL** to ship production-ready systems—from LLM re-ranking RAG pipelines and MCP servers to real-time data synchronization and PDF export engines.
 
-Here are some ideas to get you started:
-
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-
-
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-- 🌱 I’m currently learning Front end development
-- 📫 How to reach me j.b.aribaskar1515@gmail.com
-- 💬 Ask me about web development
-- 📫 More details - [aribaskar.tech](https://aribaskar.tech/)
-
-<div style="display: flex;" align = "center">
-   <img src="https://github-readme-stats.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true" alt="GitHub Stats" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=Aribaskar_jb&theme=github-dark" alt="LeetCode Badges" width="230" />
-
+<div align="center">
+  <img src="https://img.shields.io/badge/Focus-Interested_in_AI_%26_Agents-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="Interested in AI & Agents"/>
+  <img src="https://img.shields.io/badge/Exploring-RAG_%7C_LLMs_%7C_MCP-0EA5E9?style=for-the-badge&logo=anthropic&logoColor=white" alt="Exploring RAG, LLMs, MCP"/>
+  <img src="https://img.shields.io/badge/Building_With-Python_%2B_FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="Building with Python & FastAPI"/>
 </div>
 
+<br/>
+
+- 🔭 Currently building **full-stack product features, real-time GraphQL systems, and AI agent tooling** at Horizon56
+- 🧠 **Aspiring & actively learning AI Engineering**—building **RAG pipelines, LLM re-ranking, MCP servers, and Python/FastAPI backends**
+- 💬 Ask me about **Vue.js, Angular, React, TypeScript, Python, FastAPI, Rich-Text Editors (ProseMirror/Tiptap), or AI/MCP workflows**
+- 📫 Reach me at **j.b.aribaskar1515@gmail.com**
+
+---
+
+### 🤖 AI & Backend Engineering Highlights
+
+- **AI Help Search (RAG + LLM Re-ranking):** Improved search relevance with eval-driven tuning and LLM re-ranking, boosting top-1 accuracy from **78% to 95%** at **~7× lower inference cost**.
+- **Model Context Protocol (MCP) Tooling:** Built an internal MCP server exposing **10 read-only tools** so AI coding agents (Claude Code) can query sessions, pull requests, and code reviews directly.
+- **Python & FastAPI Services:** Building lightweight, high-throughput API backends for AI workflows, structured data processing, and agent tool integrations.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages:** `TypeScript` • `JavaScript (ES6+)` • `Python` • `C#` • `HTML5` • `CSS3 / SCSS` • `GraphQL`  
+**Frontend:** `Vue.js` • `Angular` • `React` • `Next.js` • `ProseMirror` • `Tiptap` • `CodeMirror` • `RxJS` • `PrimeNG` • `Material UI`  
+**Backend & AI:** `FastAPI` • `.NET` • `Node.js` • `Express` • `RAG & LLM Re-ranking` • `Model Context Protocol (MCP)` • `GraphQL Subscriptions`  
+**Databases & Tools:** `MongoDB` • `Firebase` • `Git` • `GitHub` • `PDF Export Engines`
+
+---
+
+<div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true" alt="GitHub Stats" />
+</div>
+
+<br/>
 
 [![An image of @aribaskarjb's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/aribaskarjb)](https://holopin.io/@aribaskarjb)
 
-``` JavaScript
-while(Coffee){
-   Code;
-   if(!Coffee){
-      Coffee.refill();
-      continue;
-   }
+```javascript
+while (coffee) {
+  code();
+  if (!coffee) {
+    coffee.refill();
+    continue;
+  }
 }
-return Excellence
-```
-
-### 👨‍💻Find me here! :
-
-* LinkedIn - https://www.linkedin.com/in/aribaskar-jb/
-* Instagram - https://www.instagram.com/aribaskar_jb/
-* Portfolio - https://aribaskar.tech/
-* LeetCode - https://leetcode.com/Aribaskar_jb/
-
-<div id="badges" align = "center">
-  <a href="https://www.linkedin.com/in/aribaskar-j-b-2a9735229/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://medium.com/@Aribaskar-jb">
-    <img src="https://img.shields.io/badge/Medium-grey?style=for-the-badge&logo=medium&logoColor=white" alt="medium Badge"/>
-  </a>
-</div>
-<img src="https://github.com/ArshErgon/ArshErgon/blob/main/assets/header/lineBar.png" width="100%" height="8px"/>
-
-
-
+return "Excellence";
