@@ -17,6 +17,12 @@ I am a **Software Development Engineer** at **Horizon56** with nearly **3 years 
 
 ---
 
+<div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true" alt="GitHub Stats" />
+</div> 
+
+<br/>
+
 ### 🤖 AI & Backend Engineering Highlights
 
 - **AI Help Search (RAG + LLM Re-ranking):** Improved search relevance with eval-driven tuning and LLM re-ranking, boosting top-1 accuracy from **78% to 95%** at **~7× lower inference cost**.
@@ -25,20 +31,6 @@ I am a **Software Development Engineer** at **Horizon56** with nearly **3 years 
 
 ---
 
-### 🛠️ Tech Stack
-
-**Languages:** `TypeScript` • `JavaScript (ES6+)` • `Python` • `C#` • `HTML5` • `CSS3 / SCSS` • `GraphQL`  
-**Frontend:** `Vue.js` • `Angular` • `React` • `Next.js` • `ProseMirror` • `Tiptap` • `CodeMirror` • `RxJS` • `PrimeNG` • `Material UI`  
-**Backend & AI:** `FastAPI` • `.NET` • `Node.js` • `Express` • `RAG & LLM Re-ranking` • `Model Context Protocol (MCP)` • `GraphQL Subscriptions`  
-**Databases & Tools:** `MongoDB` • `Firebase` • `Git` • `GitHub` • `PDF Export Engines`
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Aribaskar-jb&theme=light&show_icons=true" alt="GitHub Stats" />
-</div>
-
-<br/>
 
 [![An image of @aribaskarjb's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/aribaskarjb)](https://holopin.io/@aribaskarjb)
 
