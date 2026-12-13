@@ -14,7 +14,7 @@ I am a **Software Development Engineer** at **Horizon56** with nearly **3 years 
 - 🧠 **Aspiring & actively learning AI Engineering**—building **RAG pipelines, LLM re-ranking, MCP servers, and Python/FastAPI backends**
 - 💬 Ask me about **Vue.js, Angular, React, TypeScript, Python, FastAPI, Rich-Text Editors (ProseMirror/Tiptap), or AI/MCP workflows**
 - 📫 Reach me at **j.b.aribaskar1515@gmail.com**
-- 🌐 More details - [aribaskar.tech](https://aribaskar-jb.github.io/Portfolio/)
+- 🌐 More details - [aribaskar-jb.github.io/Portfolio](https://aribaskar-jb.github.io/Portfolio/)
 
 ---
 
